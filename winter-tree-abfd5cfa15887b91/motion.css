@@ -1,0 +1,47 @@
+/* Winter Tree motion. Goes into WordPress > Appearance > Customize > Additional CSS.
+   Quiet movements that never touch scrolling, all off for visitors who ask for reduced motion. */
+
+/* 1. The opening photo settles once, and the headline fades in */
+.motion .settle img{animation:settle 3.2s cubic-bezier(.2,.7,.1,1) both}
+@keyframes settle{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
+.motion .appear{animation:appear 1.4s ease .5s both}
+.motion .appear-2{animation-delay:.75s}
+.motion .appear-3{animation-delay:1s}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* 2. Content fades in once as it comes into view */
+.motion .fade{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.1,1)}
+.motion .fade.in{opacity:1;transform:none}
+
+/* 3. Service photos move slightly closer under the pointer */
+.motion .panel-pic{transition:transform 1.8s cubic-bezier(.2,.7,.1,1)}
+.motion .panel:hover .panel-pic{transform:scale(1.03)}
+
+/* 4. The strip drifts slowly and stops under the pointer */
+.motion .strip-run{animation:drift 60s linear infinite}
+.motion .strip:hover .strip-run{animation-play-state:paused}
+@keyframes drift{from{transform:none}to{transform:translateX(-25%)}}
+
+/* 5. The candle behind the opening photo glows softly */
+.glow{mix-blend-mode:screen}
+.motion .glow{animation:glow 7s ease-in-out 3s infinite}
+@keyframes glow{0%,100%{opacity:0}35%{opacity:.75}55%{opacity:.4}72%{opacity:.9}}
+
+/* 6. Two wide photos drift very slowly */
+.motion .oil-pic,.motion .name-pic{animation:breathe 28s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.06)}}
+
+/* 7. Gold catches the light once: lettering, short rules, lines and frames */
+.motion .gold{background-size:250% 100%;background-position:100% 0}
+.motion .appear .gold{animation:sheen 3s cubic-bezier(.3,.6,.2,1) 1.2s both}
+.motion .in .gold{animation:sheen 3s cubic-bezier(.3,.6,.2,1) .4s both}
+@keyframes sheen{from{background-position:100% 0}to{background-position:0 0}}
+.motion .rule,.motion .line{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.6s cubic-bezier(.2,.7,.1,1) .3s}
+.motion .rule.in,.motion .in .line{transform:none}
+.motion .fade .gold-frame{clip-path:inset(0 50% 0 50%);transition:clip-path 1.9s cubic-bezier(.3,.6,.2,1) .4s}
+.motion .fade.in .gold-frame{clip-path:inset(0)}
+
+/* 8. Columns arrive one after another, and answers fade open */
+.motion .cred:nth-child(2),.motion .good:nth-child(even){transition-delay:.15s}
+.motion .cred:nth-child(3){transition-delay:.3s}
+.motion details[open] .ans{animation:appear .7s ease both}
