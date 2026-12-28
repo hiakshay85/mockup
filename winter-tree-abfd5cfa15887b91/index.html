@@ -164,6 +164,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .row .h3{grid-column:1/-1}
 .rows{border-bottom:1px solid #6f5a45}
 
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:64px}
+.tile{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--velvet)}
+.tile-pic{width:100%;height:100%;object-fit:cover}
+.tile-glow{position:absolute;top:0;right:0;bottom:0;left:0;border:1px solid #d1a660;opacity:.35;pointer-events:none;box-shadow:inset 0 0 46px rgba(240,190,110,.3)}
+
 /* Questions */
 .faq{display:grid;grid-template-columns:5fr 7fr;gap:112px}
 details{border-top:1px solid #6f5a45}
@@ -277,6 +282,8 @@ details[open] .minus{display:inline}
   .words-big{font-size:23px}
   .word .words-small{font-size:20px}
   summary{font-size:21px}
+  .grid9{gap:6px;padding-top:36px}
+  .tile-glow{box-shadow:inset 0 0 18px rgba(240,190,110,.3)}
   .btns .btn{width:100%}
 }
 @media(max-width:460px){.foot-in{grid-template-columns:1fr;gap:36px}}
@@ -398,6 +405,21 @@ details[open] .minus{display:inline}
     <div class="row fade"><h3 class="h3">Sacred Wild Hearts Gathering</h3><p class="soft">Details on Facebook</p><p class="row-link"><a class="link" href="https://facebook.com/events/s/-sacred-wild-hearts-gathering-/1514538900503877/">View event</a></p></div>
     <div class="row fade"><h3 class="h3">Reiki sessions in Enfield</h3><p class="soft">At Sacred Keys Wellness</p><p class="row-link soft">From January 2027</p></div>
   </div></div>
+</div></section>
+
+<section class="sec" id="gallery" style="padding-top:0"><div class="wrap">
+  <div class="offer-top" style="padding-bottom:0"><h2 class="h2 fade">Photo gallery</h2><p class="lead fade">My altar, my blends, home and time outdoors.</p></div>
+  <div class="grid9 fade">
+    <div class="tile"><img class="tile-pic" src="img/gallery-journal.jpg" alt="A feather pen resting on Heather’s gold-patterned journal" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-sunset.jpg" alt="Sunset over the lake through a window lined with plants" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-elephant.jpg" alt="A gold elephant on the purple cloth of Heather’s event table" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-raindrop.jpg" alt="A raindrop held in the centre of a green leaf" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-heather-cat.jpg" alt="Heather holding an orange cat" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-ritual-oil.jpg" alt="Four small bottles of With Each Breath oil beside a candle lantern" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-raven.jpg" alt="A journal with a raven on the cover" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-heart-rock.jpg" alt="A heart-shaped rock on the shore" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+    <div class="tile"><img class="tile-pic" src="img/gallery-fire.jpg" alt="Bare feet warming in front of a wood stove" width="760" height="760" loading="lazy"><span class="tile-glow"></span></div>
+  </div>
 </div></section>
 
 <section class="sec velvet"><div class="wrap faq">

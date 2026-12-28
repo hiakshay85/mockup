@@ -45,3 +45,16 @@
 .motion .cred:nth-child(2),.motion .good:nth-child(even){transition-delay:.15s}
 .motion .cred:nth-child(3){transition-delay:.3s}
 .motion details[open] .ans{animation:appear .7s ease both}
+
+/* 9. Gallery: a soft gold glow passes diagonally across the grid while the photos drift */
+.motion .tile-glow{opacity:.18;animation:tileglow 9s ease-in-out infinite}
+.motion .tile-pic{animation:tiledrift 18s ease-in-out infinite alternate}
+.motion .tile:nth-child(even) .tile-pic{animation-direction:alternate-reverse}
+.motion .tile:nth-child(2) .tile-glow,.motion .tile:nth-child(4) .tile-glow{animation-delay:.9s}
+.motion .tile:nth-child(3) .tile-glow,.motion .tile:nth-child(5) .tile-glow,.motion .tile:nth-child(7) .tile-glow{animation-delay:1.8s}
+.motion .tile:nth-child(6) .tile-glow,.motion .tile:nth-child(8) .tile-glow{animation-delay:2.7s}
+.motion .tile:nth-child(9) .tile-glow{animation-delay:3.6s}
+/* rests while the grid is off screen */
+.motion .grid9:not(.live) .tile-glow,.motion .grid9:not(.live) .tile-pic{animation-play-state:paused}
+@keyframes tileglow{0%,60%,100%{opacity:.18}28%{opacity:1}}
+@keyframes tiledrift{from{transform:scale(1.01)}to{transform:scale(1.07)}}

@@ -7,4 +7,6 @@
   document.documentElement.classList.add('motion');
   const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.fade').forEach(e=>seen.observe(e));
+  const live=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('live',e.isIntersecting)));
+  document.querySelectorAll('.grid9').forEach(e=>live.observe(e));
 })();
