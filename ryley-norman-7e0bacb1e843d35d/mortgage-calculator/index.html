@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mortgage Calculator Halifax, Nova Scotia | Ryley Norman</title>
+<meta name="description" content="Work out your mortgage payment on a Halifax home, with mortgage insurance, the stress test, property tax and the 1.5% deed transfer tax included.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ryleynorman.com/mortgage-calculator/">
+<link rel="icon" href="../img/press-roundel.png">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/opensans.woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/calculator.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much do I need for a down payment?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least 5% of the first $500,000 and 10% of anything above that. On a $550,000 home that is $30,000. At $1,500,000 or more, the minimum is 20%."}}, {"@type": "Question", "name": "What is mortgage insurance, and who pays it?", "acceptedAnswer": {"@type": "Answer", "text": "If you put down less than 20%, the lender must insure the mortgage. You pay the premium, usually by adding it to the mortgage. The rates here are from CMHC : 2.8% to 4% of the mortgage over 25 years, and 3% to 4.2% over 30 years."}}, {"@type": "Question", "name": "Why does a lender test me at a higher rate?", "acceptedAnswer": {"@type": "Answer", "text": "Lenders check that you could still pay if rates went up. They use your rate plus 2%, or 5.25%, whichever is higher. The calculator shows that payment beside your real one."}}, {"@type": "Question", "name": "How much is deed transfer tax in Halifax?", "acceptedAnswer": {"@type": "Answer", "text": "Halifax charges 1.5% of the price, due on closing day. Other municipalities set their own rate, listed on the Province of Nova Scotia rate list . Buyers from outside the province may also owe a separate provincial tax unless they move here in time. See the provincial page ."}}, {"@type": "Question", "name": "Is there help for first-time buyers?", "acceptedAnswer": {"@type": "Answer", "text": "The Nova Scotia First-time Home Buyers Program lets eligible buyers put down as little as 2% through participating credit unions. In HRM and East Hants the home can cost up to $570,000, and household income must be under $200,000. Ask me and I can point you to a local broker who works with it."}}, {"@type": "Question", "name": "Which costs are not included?", "acceptedAnswer": {"@type": "Answer", "text": "Legal fees, a home inspection, an appraisal, title and home insurance, moving, and HST on a newly built home. Ask for quotes early so closing day holds no surprises."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Halifax mortgage calculator", "url": "https://ryleynorman.com/mortgage-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ryleynorman.com/"}, {"@type": "ListItem", "position": 2, "name": "Mortgage Calculator Halifax, Nova Scotia", "item": "https://ryleynorman.com/mortgage-calculator/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><img src="../img/press-logo-colour.png" width="520" height="185" alt="Press Realty"><span>Ryley Norman<small>REALTOR®</small></span></a>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="../listings/index.html">Search homes</a>
+      <a href="../home-buyers/index.html">Buying</a>
+      <a href="../selling/index.html">Selling</a>
+      <a href="../military/index.html">Military moves</a>
+      <a href="../about/index.html">About Ryley</a>
+    </nav>
+    <a class="btn" href="tel:+19025806226" aria-label="Call Ryley">Call<span>&nbsp;Ryley</span></a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 2h20M1 8h20M1 14h20"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="calc-top dark"><div class="wrap"><h1>What would your Halifax home cost a month?</h1><p class="lead">Built on Canadian mortgage rules, with Halifax taxes already filled in. Change any number and the answer follows.</p></div></section>
+<form class="calc wrap" id="calc" aria-label="Mortgage calculator">
+ <div class="box">
+  <div class="ins">
+   <div class="f"><div class="r"><label for="price">Home price</label><div class="mny p">$<input id="price" inputmode="numeric" autocomplete="off"></div></div>
+    <input id="priceR" type="range" min="150000" max="1500000" step="5000" aria-label="Home price slider"></div>
+   <div class="f"><div class="r"><label for="down">Down payment</label><div class="pair"><div class="mny p">$<input id="down" inputmode="numeric" autocomplete="off"></div><div class="mny q"><input id="pct" inputmode="decimal" autocomplete="off" aria-label="Down payment, percent">%</div></div></div>
+    <input id="pctR" type="range" min="5" max="50" step="0.5" aria-label="Down payment slider, percent">
+    <div class="warn" id="short" role="status" hidden><span id="shortText"></span> <button type="button" id="useMin">Use the minimum</button></div></div>
+   <div class="duo">
+    <div class="f"><label for="rate">Interest rate</label><div class="mny" style="margin-top:8px"><input id="rate" inputmode="decimal" autocomplete="off">%</div><p class="hint">4.39% was the lowest 5-year fixed rate on <a href="https://www.ratehub.ca/prime-rate" target="_blank" rel="noopener">Ratehub</a> on December 28, 2026. A lender will give you yours.</p></div>
+    <fieldset class="f" style="border:0;margin:0;padding:0"><legend class="lb" style="padding:0;font-weight:600;font-size:15px">Rate type</legend><div class="seg"><label><input type="radio" name="kind" value="fixed" checked><span>Fixed</span></label><label><input type="radio" name="kind" value="variable"><span>Variable</span></label></div></fieldset>
+   </div>
+   <fieldset class="f" style="border:0;margin:0;padding:0"><legend class="lb" style="padding:0;font-weight:600;font-size:15px">Years to pay it off</legend><div class="seg"><label><input type="radio" name="years" value="15"><span>15</span></label><label><input type="radio" name="years" value="20"><span>20</span></label><label><input type="radio" name="years" value="25" checked><span>25</span></label><label><input type="radio" name="years" value="30"><span>30</span></label></div>
+    <label class="chk" id="firstBox" hidden><input type="checkbox" id="first">I’m a first-time buyer, or the home is newly built</label><p class="hint" id="note30" role="status" hidden></p></fieldset>
+   <fieldset class="f" style="border:0;margin:0;padding:0"><legend class="lb" style="padding:0;font-weight:600;font-size:15px">How often you pay</legend><div class="seg"><label><input type="radio" name="often" value="month" checked><span>Monthly</span></label><label><input type="radio" name="often" value="two"><span>Every 2 weeks</span></label><label><input type="radio" name="often" value="fast"><span>Faster, every 2 weeks</span></label></div></fieldset>
+   <div class="f"><span class="lb">Other costs of the home</span>
+    <div class="trio"><label>Property tax a year<div class="mny">$<input id="tax" inputmode="numeric" autocomplete="off"></div></label><label>Heat a month<div class="mny">$<input id="heat" inputmode="numeric" value="0" autocomplete="off"></div></label><label>Condo fees a month<div class="mny">$<input id="condo" inputmode="numeric" value="0" autocomplete="off"></div></label></div>
+    <p class="hint">The property tax is an estimate: the <a href="https://www.halifax.ca/home-property/property-taxes/tax-rates" target="_blank" rel="noopener">2026/27 urban Halifax rate</a> applied to the price. Replace it with the real bill. Ask the seller for a year of heating bills.</p></div>
+  </div>
+  <div class="out dark" aria-live="polite">
+   <span class="k">Your mortgage payment</span><strong class="big" id="pay"></strong><span class="per" id="per"></span><span class="small" id="basis" style="margin-top:8px"></span>
+   <dl>
+    <div><dt>Monthly, with tax, heat and fees</dt><dd id="oAll"></dd></div>
+    <div><dt>Cash needed at closing<small id="oCashNote"></small></dt><dd id="oCash"></dd></div>
+    <div><dt>Mortgage insurance<small id="oInsNote"></small></dt><dd id="oIns"></dd></div>
+    <div><dt>Payment the lender tests<small id="oStressNote"></small></dt><dd id="oStress"></dd></div>
+    <div><dt>Household income guide<small>Housing at 39% of income, no other debts</small></dt><dd id="oInc"></dd></div>
+   </dl>
+   <div class="go"><a class="btn light" href="../listings/index.html">Search homes for sale</a><a class="btn line" href="../contact/index.html">Talk it through with Ryley</a></div>
+   <p class="small">An estimate to plan with, not a mortgage offer or approval. Nothing you type here is sent or saved.</p>
+  </div>
+ </div>
+ <div class="see">
+  <section class="pane"><h2>Where the first month goes</h2><p class="sub">Early payments are mostly interest. That shifts every month.</p><div class="barx" id="bar" aria-hidden="true"></div><ul class="key" id="key"></ul></section>
+  <section class="pane"><h2>What you still owe, year by year</h2><p class="sub" id="sub5"></p><div class="plot" id="plot"></div>
+   <details><summary>See every year as a table</summary><div class="tbl" tabindex="0" role="group" aria-label="Yearly mortgage table"><table><thead><tr><th>Year</th><th>Mortgage paid off</th><th>Interest paid</th><th>Still owing</th></tr></thead><tbody id="rows"></tbody></table></div></details></section>
+ </div>
+ <div class="mini dark" id="mini" data-off><div><b id="payMini"></b><span id="perMini"></span></div><a class="btn light" href="#pay">See the details</a></div>
+</form>
+<section class="sec"><div class="wrap two"><div class="stick"><h2>The rules behind the numbers</h2><p>Figures checked at the linked sources on December 28, 2026.</p><div class="acts"><a class="link" href="../home-buyers/index.html">Read all the buyer questions</a></div></div><div><div class="faq"><details><summary>How much do I need for a down payment?</summary><div class="a"><p>You need at least 5% of the first $500,000 and 10% of anything above that. On a $550,000 home that is $30,000. At $1,500,000 or more, the minimum is 20%.</p></div></details><details><summary>What is mortgage insurance, and who pays it?</summary><div class="a"><p>If you put down less than 20%, the lender must insure the mortgage. You pay the premium, usually by adding it to the mortgage. The rates here are from <a href="https://cmhc-schl.gc.ca/en/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost" target="_blank" rel="noopener">CMHC</a>: 2.8% to 4% of the mortgage over 25 years, and 3% to 4.2% over 30 years.</p></div></details><details><summary>Why does a lender test me at a higher rate?</summary><div class="a"><p>Lenders check that you could still pay if rates went up. They use your rate plus 2%, or 5.25%, whichever is higher. The calculator shows that payment beside your real one.</p></div></details><details><summary>How much is deed transfer tax in Halifax?</summary><div class="a"><p>Halifax charges 1.5% of the price, due on closing day. Other municipalities set their own rate, listed on the <a href="https://novascotia.ca/sns/pdf/ans-property-dtt-rates.pdf" target="_blank" rel="noopener">Province of Nova Scotia rate list</a>. Buyers from outside the province may also owe a separate provincial tax unless they move here in time. See the <a href="https://novascotia.ca/non-resident-provincial-deed-transfer-tax" target="_blank" rel="noopener">provincial page</a>.</p></div></details><details><summary>Is there help for first-time buyers?</summary><div class="a"><p>The <a href="https://novascotia.ca/first-time-home-buyers-program-pilot/" target="_blank" rel="noopener">Nova Scotia First-time Home Buyers Program</a> lets eligible buyers put down as little as 2% through participating credit unions. In HRM and East Hants the home can cost up to $570,000, and household income must be under $200,000. Ask me and I can point you to a local broker who works with it.</p></div></details><details><summary>Which costs are not included?</summary><div class="a"><p>Legal fees, a home inspection, an appraisal, title and home insurance, moving, and HST on a newly built home. Ask for quotes early so closing day holds no surprises.</p></div></details></div></div></div></section>
+
+<section class="warm sec"><div class="wrap"><div class="headrow2"><h2>More on paying for a home</h2><a class="link" href="../blog/index.html">See all articles</a></div><div class="rel"><a href="../halifax-real-estate-for-first-time-buyers-in-2025/index.html"><div class="pic"><img src="../img/snowhouse.webp" width="1400" height="1000" alt="Grey and brown Halifax houses after a snowfall" loading=lazy decoding=async></div><h3>Halifax real estate for first-time buyers in 2025</h3><time datetime="2025-01-23">January 23, 2025</time></a><a href="../are-starter-homes-still-worth-it-in-2025-halifax-buyers-read-this/index.html"><div class="pic"><img src="../img/rowgrey.webp" width="1400" height="1000" alt="Painted wooden houses side by side in Halifax" loading=lazy decoding=async></div><h3>Are starter homes still worth it in 2025? Halifax buyers, read this</h3><time datetime="2025-03-24">March 24, 2025</time></a><a href="../1945-2/index.html"><div class="pic"><img src="../img/snow.webp" width="800" height="640" alt="Red and blue Halifax houses under snow" loading=lazy decoding=async></div><h3>Why you should consider partnering up to buy a home</h3><time datetime="2024-02-24">February 24, 2024</time></a></div></div></section>
+
+<section class="contact dark"><div class="wrap talk" id="talk">
+  <div>
+    <h2>Want a second look at your numbers?</h2><p class="lead" style="margin-top:14px">I can put you in touch with a mortgage broker I trust.</p>
+    <div class="direct"><a href="tel:+19025806226">(902) 580-6226</a><a href="mailto:rnorman@pressrealty.ca">rnorman@pressrealty.ca</a><span class="cap">Press Realty, 233 Bedford Highway, Halifax</span></div>
+    <form class="msg">
+      <label>First name<input autocomplete="given-name" required></label>
+      <label>Last name<input autocomplete="family-name" required></label>
+      <label>Email<input type="email" autocomplete="email" required></label>
+      <label>Phone (optional)<input type="tel" autocomplete="tel"></label>
+      <label class="full">What’s on your mind?<select><option>Buying a home</option><option>Selling a home</option><option>What my home is worth</option><option>A posting to CFB Halifax or Shearwater</option><option>An investment property</option><option selected>A mortgage or budget question</option><option>Something else</option></select></label>
+      <label class="full">Anything I should know? (optional)<textarea rows="3"></textarea></label>
+      <button class="btn full" type="submit">Send to Ryley</button>
+      <p class="sent" role="status" hidden>This is a design preview, so nothing was sent. On the finished site this message will go to Ryley.</p>
+    </form>
+  </div>
+  <img src="../img/ryley-door.webp" width="1000" height="1250" alt="Ryley Norman smiling, leaning in a doorway" loading=lazy decoding=async>
+</div></section>
+</main>
+<footer class="dark">
+  <div class="wrap">
+    <div class="agent"><img src="../img/press-logo-white.png" width="520" height="138" loading="lazy" alt="Press Realty"><div><b>Ryley Norman</b><br>REALTOR®<br><a href="tel:+19025806226">(902) 580-6226</a><br><a href="mailto:rnorman@pressrealty.ca">rnorman@pressrealty.ca</a></div><div>233 Bedford Highway<br>Halifax, NS B3M 2J9<br>Office <a href="tel:+19024574000">(902) 457-4000</a></div></div>
+    <nav class="fl" aria-label="Footer"><a href="../listings/index.html">Search homes</a><a href="../home-buyers/index.html">Buying</a><a href="../mortgage-calculator/index.html">Mortgage calculator</a><a href="../selling/index.html">Selling</a><a href="../military/index.html">Military moves</a><a href="../about/index.html">About</a><a href="../testimonials/index.html">Reviews</a><a href="../blog/index.html">Blog</a><a href="../contact/index.html">Contact</a></nav>
+    <div class="legal"><p>The trademarks REALTOR®, REALTORS® and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA.</p><p>Website by <a href="https://quantumbyteit.com" target="_blank" rel="noopener">QuantumByte IT Inc.</a></p><small class="credits">Photos: Jan Walter Luigi on Unsplash.</small></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script><script src="../assets/mortgage.js"></script><script src="../assets/calculator.js"></script>
+</body>
+</html>

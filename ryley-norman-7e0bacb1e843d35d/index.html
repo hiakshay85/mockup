@@ -2,9 +2,10 @@
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ryley Norman | Halifax REALTOR® | Press Realty</title>
-<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Home page design concept for Ryley Norman, a Halifax REALTOR® at Press Realty. A full, scrollable website page with a Northwest Arm photo, home search panel, Halifax and Dartmouth areas, featured listings, military relocation help, selling, client reviews with stars, blog posts and a contact form. Switch between the desktop and phone view. Also called a homepage mock-up or web design proof.">
 <meta name="description" content="Buy or sell a home in Halifax and Dartmouth with Ryley Norman, REALTOR® at Press Realty. Relocation help for families posted to CFB Halifax and Shearwater.">
 <link rel="icon" href="img/press-roundel.png">
 <link rel="preload" as="font" type="font/woff2" href="fonts/opensans.woff2" crossorigin>
@@ -150,6 +151,7 @@ nav.main a:hover{border-color:var(--gilt)}
 .feat{background:var(--mist);padding-block:var(--gap)}
 .feat .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:clamp(24px,2.6vw,38px)}
 .feat .top p{margin-top:8px;color:var(--soft)}
+.feat .top .link{margin-left:auto}
 .homes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,24px)}
 .home{background:#fff;border-radius:22px;overflow:clip;box-shadow:0 24px 44px -32px rgba(2,40,48,.55);transition:transform .35s,box-shadow .35s}
 .shot{position:relative;aspect-ratio:4/3;display:grid;align-items:end;background:linear-gradient(#BFE0DB,#DCEDEA);color:var(--teal)}
@@ -377,11 +379,11 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
   <div class="wrap bar">
     <a class="brand" href="#top"><img src="img/press-logo-colour.png" width="520" height="185" alt="Press Realty"><span>Ryley Norman<small>REALTOR®</small></span></a>
     <nav class="main" id="nav" aria-label="Main">
-      <a href="#search">Search homes</a>
-      <a href="https://ryleynorman.com/home-buyers/" target="_blank" rel="noopener">Buying</a>
-      <a href="#selling">Selling</a>
-      <a href="#military">Military moves</a>
-      <a href="#about">About Ryley</a>
+      <a href="listings/index.html">Search homes</a>
+      <a href="home-buyers/index.html">Buying</a>
+      <a href="selling/index.html">Selling</a>
+      <a href="military/index.html">Military moves</a>
+      <a href="about/index.html">About Ryley</a>
     </nav>
     <a class="btn" href="tel:+19025806226" aria-label="Call Ryley">Call<span>&nbsp;Ryley</span></a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 2h20M1 8h20M1 14h20"/></svg></button>
@@ -413,7 +415,7 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
       <h2>I know what it is to land somewhere new</h2>
       <p class="lead">I come from a military family, so we moved every few years. I grew up mostly in Alberta, spent five years in Toronto, and have now come back to Halifax for the second time.</p>
       <p>My mother started selling real estate in 1999, and I followed her into it in 2018. I chose Press Realty because it is boutique, locally owned and feels like family.</p>
-      <div class="acts"><a class="btn" href="#talk">Book a call with Ryley</a><a class="link" href="https://ryleynorman.com/about/" target="_blank" rel="noopener">Read Ryley’s full story</a></div>
+      <div class="acts"><a class="btn" href="#talk">Book a call with Ryley</a><a class="link" href="about/index.html">Read Ryley’s full story</a></div>
     </div>
   </div>
 </section>
@@ -463,7 +465,7 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 
 <!-- Featured listings: placeholder. Swap .homes for the IDX Broker featured listings widget. -->
 <section class="feat" id="listings"><div class="wrap">
-  <div class="top"><div><h2>Ryley’s featured listings</h2><p>Placeholder. Ryley’s own listings will load here from IDX.</p></div><a class="link" href="https://ryleynorman.idxbroker.com/idx/map/mapsearch" target="_blank" rel="noopener">Search every home for sale</a></div>
+  <div class="top"><div><h2>Ryley’s featured listings</h2><p>Placeholder. Ryley’s own listings will load here from IDX.</p></div><a class="link" href="https://ryleynorman.idxbroker.com/idx/map/mapsearch" target="_blank" rel="noopener">Search every home for sale</a><a class="btn" href="mortgage-calculator/index.html">Mortgage calculator</a></div>
   <div class="homes" tabindex="0" role="group" aria-label="Featured listings placeholder">
       <article class="home"><div class="shot"><svg viewBox="0 0 320 130" aria-hidden="true"><path d="M8 122V62l38-30 38 30v60M84 122V48h64v74M84 48l12-18h40l12 18M148 122V66l34-34 34 34v56M216 122V56h84v66M210 56l48-28 50 28M34 122V94h24v28M36 66h20v16H36zM98 62h14v18H98zM120 62h14v18h-14zM106 122V96h20v26M172 122V94h20v28M172 66h20v16h-20zM232 72h16v18h-16zM268 72h16v18h-16zM248 122v-24h20v24M0 122h320" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Listing photo</span></div><div class="info"><b>Price</b><p>Street address, community</p><ul><li>Beds</li><li>Baths</li><li>Square feet</li></ul><small>MLS® number. Listed by Press Realty.</small></div></article>
       <article class="home"><div class="shot"><svg viewBox="0 0 320 130" aria-hidden="true"><path d="M8 122V62l38-30 38 30v60M84 122V48h64v74M84 48l12-18h40l12 18M148 122V66l34-34 34 34v56M216 122V56h84v66M210 56l48-28 50 28M34 122V94h24v28M36 66h20v16H36zM98 62h14v18H98zM120 62h14v18h-14zM106 122V96h20v26M172 122V94h20v28M172 66h20v16h-20zM232 72h16v18h-16zM268 72h16v18h-16zM248 122v-24h20v24M0 122h320" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Listing photo</span></div><div class="info"><b>Price</b><p>Street address, community</p><ul><li>Beds</li><li>Baths</li><li>Square feet</li></ul><small>MLS® number. Listed by Press Realty.</small></div></article>
@@ -474,12 +476,12 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 <section class="warm"><div class="wrap serv">
   <h2>Where I can help</h2>
   <ul>
-    <li><a href="https://ryleynorman.com/home-buyers/" target="_blank" rel="noopener"><h3>First-time buyers</h3><p>I coach you through it from start to finish.</p></a></li>
-    <li><a href="#selling"><h3>Market analysis</h3><p>I run the numbers first, buying or selling.</p></a></li>
-    <li><a href="#selling"><h3>Targeted marketing</h3><p>Creative marketing for the people you need to reach.</p></a></li>
-    <li><a href="#talk"><h3>Investment properties</h3><p>For investors, across a range of property types.</p></a></li>
-    <li><a href="#talk"><h3>Rural service</h3><p>On the road for clients within an hour of Halifax.</p></a></li>
-    <li><a href="#talk"><h3>Planning help</h3><p>We sit down and build a plan around your situation.</p></a></li>
+    <li><a href="home-buyers/index.html"><h3>First-time buyers</h3><p>I coach you through it from start to finish.</p></a></li>
+    <li><a href="selling/index.html"><h3>Market analysis</h3><p>I run the numbers first, buying or selling.</p></a></li>
+    <li><a href="selling/index.html"><h3>Targeted marketing</h3><p>Creative marketing for the people you need to reach.</p></a></li>
+    <li><a href="listings/index.html"><h3>Investment properties</h3><p>For investors, across a range of property types.</p></a></li>
+    <li><a href="listings/index.html"><h3>Rural service</h3><p>On the road for clients within an hour of Halifax.</p></a></li>
+    <li><a href="contact/index.html"><h3>Planning help</h3><p>We sit down and build a plan around your situation.</p></a></li>
   </ul>
 </div></section>
 
@@ -492,7 +494,7 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
     <div>
       <p class="lead">My father served ten years in the PPCLI, then became an air force firefighter. Every few years we packed up and moved.</p>
       <p>I help CAF and RCMP families posted to CFB Halifax, Shearwater and Greenwood. When your house hunting trip starts, my whole week is yours.</p>
-      <div class="acts"><a class="btn light" href="#talk">Plan your house hunting trip</a><a class="link" href="https://ryleynorman.com/military/" target="_blank" rel="noopener">See military relocation help</a></div>
+      <div class="acts"><a class="btn light" href="#talk">Plan your house hunting trip</a><a class="link" href="military/index.html">See military relocation help</a></div>
       <figure class="dad"><img style="border-radius:12px" src="img/father.webp" width="430" height="306" loading="lazy" alt="Ryley’s father in firefighting gear beside a fire truck"><figcaption>My father as an air force firefighter.</figcaption></figure>
     </div>
     <div>
@@ -508,7 +510,7 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 
 <section class="sell" id="selling">
   <div class="wrap">
-    <div class="top"><h2>How I sell your home</h2><a class="btn" href="#talk">Ask what your home is worth</a></div>
+    <div class="top"><h2>How I sell your home</h2><div class="acts" style="margin-top:0"><a class="link" href="selling/index.html">See the full plan</a><a class="btn" href="#talk">Ask what your home is worth</a></div></div>
     <div class="stack">
       <article class="panel p1"><div class="say"><h3>Price it with real numbers</h3><p>A market analysis comes first, so the price makes sense to you and to buyers.</p></div><figure><img src="img/sell-1.webp" width="1500" height="1150" loading="lazy" alt="A shingled Cape Cod house at dusk with its windows lit"><figcaption>Past listing in Cheverie</figcaption></figure></article>
       <article class="panel p2"><div class="say"><h3>Show it at its best</h3><p>Staging consultation, high-resolution photos and video, and a 3D iGuide tour.</p></div><figure><img src="img/sell-2.webp" width="1500" height="1150" loading="lazy" alt="Condo living room with a curved wall of windows"><figcaption>Past condo listing</figcaption></figure></article>
@@ -519,7 +521,7 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 
 <section class="revs dark">
   <img class="bg" src="img/bridge.webp" width="2200" height="1200" loading="lazy" alt="">
-  <div class="wrap headrow"><h2>What clients say</h2>
+  <div class="wrap headrow"><h2>What clients say</h2><a class="link" style="margin-left:auto" href="testimonials/index.html">All reviews</a>
     <div class="pn"><button id="prev" aria-label="Previous review"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 7H2M8 1 2 7l6 6"/></svg></button><button id="next" aria-label="Next review"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 7h17M12 1l6 6-6 6"/></svg></button></div></div>
   <div class="wrap"><div class="track" id="track" tabindex="0" role="group" aria-label="Client reviews">
       <figure class="card lead"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" width="20" height="20"><path d="M10 1.300l2.700 5.500 6 .9-4.350 4.200 1.050 6L10 15.050 4.600 17.900l1.050-6L1.300 7.700l6-.9z"/></svg><svg viewBox="0 0 20 20" width="20" height="20"><path d="M10 1.300l2.700 5.500 6 .9-4.350 4.200 1.050 6L10 15.050 4.600 17.900l1.050-6L1.300 7.700l6-.9z"/></svg><svg viewBox="0 0 20 20" width="20" height="20"><path d="M10 1.300l2.700 5.500 6 .9-4.350 4.200 1.050 6L10 15.050 4.600 17.900l1.050-6L1.300 7.700l6-.9z"/></svg><svg viewBox="0 0 20 20" width="20" height="20"><path d="M10 1.300l2.700 5.500 6 .9-4.350 4.200 1.050 6L10 15.050 4.600 17.900l1.050-6L1.300 7.700l6-.9z"/></svg><svg viewBox="0 0 20 20" width="20" height="20"><path d="M10 1.300l2.700 5.500 6 .9-4.350 4.200 1.050 6L10 15.050 4.600 17.900l1.050-6L1.300 7.700l6-.9z"/></svg></div><blockquote>I would say that I will trust him with my next home purchase, however he did such a good job the first time that I don’t think it will be necessary.</blockquote><details><summary>Read the full review<span class="sr"> from Steve Richards</span></summary><p>Ryley Norman facilitated the purchase of our first home, remotely and from separate time zones, in the late fall/early winter of 2022. He was mindful of our needs and interests while we considered the options and when we found our dream home, Ryley acted with thoroughness and integrity during every transaction. Throughout the process he was thoughtful and professional and consistently satisfied our many, many questions promptly and without chagrin.</p><p>I sincerely recommend Ryley Norman if you are buying or selling a home in Nova Scotia. I would say that I will trust him with my next home purchase, however he did such a good job the first time that I don’t think it will be necessary.</p></details><figcaption><i aria-hidden="true">SR</i><span><b>Steve Richards</b>First home, bought remotely in 2022</span></figcaption></figure>
@@ -531,12 +533,12 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 
 <section class="jour">
   <div class="wrap">
-    <div class="headrow"><h2>From the blog</h2><a class="link" href="https://ryleynorman.com/blog/" target="_blank" rel="noopener">See all articles</a></div>
+    <div class="headrow"><h2>From the blog</h2><a class="link" href="blog/index.html">See all articles</a></div>
     <div class="posts">
-      <a class="main" href="https://ryleynorman.com/how-to-pick-the-right-real-estate-agent-in-nova-scotia/" target="_blank" rel="noopener"><div class="pic"><img src="img/shingle.webp" width="1300" height="1000" loading="lazy" alt="A dog looking out the window of a grey shingled Halifax house"></div><h3>How to pick the right real estate agent in Nova Scotia</h3><time datetime="2026-03-18">March 18, 2026</time></a>
+      <a class="main" href="how-to-pick-the-right-real-estate-agent-in-nova-scotia/index.html"><div class="pic"><img src="img/shingle.webp" width="1300" height="1000" loading="lazy" alt="A dog looking out the window of a grey shingled Halifax house"></div><h3>How to pick the right real estate agent in Nova Scotia</h3><time datetime="2026-03-18">March 18, 2026</time></a>
       <div class="side">
-        <a href="https://ryleynorman.com/are-starter-homes-still-worth-it-in-2025-halifax-buyers-read-this/" target="_blank" rel="noopener"><div class="pic"><img src="img/snow.webp" width="800" height="640" loading="lazy" alt="Red and blue Halifax houses under snow"></div><div><h3>Are starter homes still worth it in 2025?</h3><time datetime="2025-03-24">March 24, 2025</time></div></a>
-        <a href="https://ryleynorman.com/halifax-real-estate-for-first-time-buyers-in-2025/" target="_blank" rel="noopener"><div class="pic"><img src="img/rows.webp" width="800" height="640" loading="lazy" alt="A row of painted townhouses in central Halifax"></div><div><h3>Halifax real estate for first-time buyers in 2025</h3><time datetime="2025-01-23">January 23, 2025</time></div></a>
+        <a href="are-starter-homes-still-worth-it-in-2025-halifax-buyers-read-this/index.html"><div class="pic"><img src="img/snow.webp" width="800" height="640" loading="lazy" alt="Red and blue Halifax houses under snow"></div><div><h3>Are starter homes still worth it in 2025?</h3><time datetime="2025-03-24">March 24, 2025</time></div></a>
+        <a href="halifax-real-estate-for-first-time-buyers-in-2025/index.html"><div class="pic"><img src="img/rows.webp" width="800" height="640" loading="lazy" alt="A row of painted townhouses in central Halifax"></div><div><h3>Halifax real estate for first-time buyers in 2025</h3><time datetime="2025-01-23">January 23, 2025</time></div></a>
       </div>
     </div>
   </div>
@@ -565,13 +567,14 @@ footer .wrap{padding-block:clamp(56px,6vw,96px) 32px}
 <footer class="dark">
   <div class="wrap">
     <div class="agent"><img src="img/press-logo-white.png" width="520" height="138" loading="lazy" alt="Press Realty"><div><b>Ryley Norman</b><br>REALTOR®<br><a href="tel:+19025806226">(902) 580-6226</a><br><a href="mailto:rnorman@pressrealty.ca">rnorman@pressrealty.ca</a></div><div>233 Bedford Highway<br>Halifax, NS B3M 2J9<br>Office <a href="tel:+19024574000">(902) 457-4000</a></div></div>
-    <nav class="fl" aria-label="Footer"><a href="#search">Search homes</a><a href="https://ryleynorman.com/home-buyers/" target="_blank" rel="noopener">Buying</a><a href="#selling">Selling</a><a href="#military">Military moves</a><a href="#about">About</a><a href="https://ryleynorman.com/blog/" target="_blank" rel="noopener">Blog</a><a href="#talk">Contact</a></nav>
+    <nav class="fl" aria-label="Footer"><a href="listings/index.html">Search homes</a><a href="home-buyers/index.html">Buying</a><a href="mortgage-calculator/index.html">Mortgage calculator</a><a href="selling/index.html">Selling</a><a href="military/index.html">Military moves</a><a href="about/index.html">About</a><a href="testimonials/index.html">Reviews</a><a href="blog/index.html">Blog</a><a href="contact/index.html">Contact</a></nav>
     <div class="legal"><p>The trademarks REALTOR®, REALTORS® and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA. The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by CREA and identify the quality of services provided by real estate professionals who are members of CREA.</p><p>Website by <a href="https://quantumbyteit.com" target="_blank" rel="noopener">QuantumByte IT Inc.</a></p><small class="credits">Halifax photos: Jan Walter Luigi, nuketas, jason_xlx, charliewarl, pamslens and gabriel_17 on Unsplash. Ferry photo: <a href="https://commons.wikimedia.org/wiki/File:2022-08-15_03_Halifax_Transit_ferry,_VINCENT_COLEMAN_-_IMO_9850317_-_Canada.jpg">Gordon Leggett, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, background removed.</small></p></div>
   </div>
 </footer>
 
 <script>
 {
+if(self!==top&&innerWidth<=420)document.documentElement.style.scrollbarWidth='none'; // phone preview only
 const $=i=>document.getElementById(i),idx='https://ryleynorman.idxbroker.com/';
 const top_=$('top'),nav=$('nav'),menu=$('menu');
 addEventListener('scroll',()=>top_.classList.toggle('on',scrollY>innerHeight*.8),{passive:true});
