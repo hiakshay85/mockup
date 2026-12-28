@@ -71,7 +71,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .hero{position:relative;height:100vh;min-height:720px;max-height:1080px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
 .hero-pic{position:absolute;top:0;right:0;width:74%;height:84%;overflow:hidden}
 .hero-pic img{width:100%;height:100%;object-fit:cover;object-position:100% 40%}
-.glow{position:absolute;z-index:1;top:-6%;left:10%;width:52%;height:78%;opacity:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,176,92,.42) 0%,rgba(255,150,70,.14) 34%,rgba(255,150,70,0) 66%)}
+.glow{position:absolute;z-index:1;top:-2%;left:20%;width:52%;height:72%;opacity:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,176,92,.42) 0%,rgba(255,150,70,.14) 34%,rgba(255,150,70,0) 66%)}
 .hero-side{position:absolute;top:0;bottom:0;left:26%;width:32%;background-image:linear-gradient(90deg,rgba(21,14,29,1) 0%,rgba(21,14,29,0) 100%)}
 .hero-low{position:absolute;right:0;bottom:16%;left:0;height:36%;background-image:linear-gradient(180deg,rgba(21,14,29,0) 0%,rgba(21,14,29,1) 100%)}
 .hero-top{position:absolute;top:0;right:0;left:0;height:200px;background-image:linear-gradient(180deg,rgba(21,14,29,.8) 0%,rgba(21,14,29,0) 100%)}
@@ -157,10 +157,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .name-in{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:end}
 
 /* Events */
-.row{display:grid;grid-template-columns:6fr 5fr 2fr;gap:48px;align-items:baseline;border-top:1px solid #6f5a45;padding-top:36px;padding-bottom:36px}
+.happen{display:grid;grid-template-columns:5fr 7fr;gap:96px;align-items:center;padding-top:72px}
+.row{display:grid;grid-template-columns:1fr auto;column-gap:32px;row-gap:8px;align-items:baseline;border-top:1px solid #6f5a45;padding-top:36px;padding-bottom:36px}
 .row .h3{font-size:clamp(26px,2.2vw,33px)}
-.row-link{text-align:right}
-.rows{border-bottom:1px solid #6f5a45;margin-top:72px}
+.row-link{text-align:left}
+.row .h3{grid-column:1/-1}
+.rows{border-bottom:1px solid #6f5a45}
 
 /* Questions */
 .faq{display:grid;grid-template-columns:5fr 7fr;gap:112px}
@@ -216,8 +218,7 @@ details[open] .minus{display:inline}
   .good{padding-bottom:26px}
   .duo{padding-left:36px}
   .creds{gap:36px;padding-top:88px}
-  .row{grid-template-columns:1fr 1fr;gap:20px}
-  .row-link{text-align:left}
+  .happen{gap:48px}
   .foot-in{grid-template-columns:1fr 1fr}
 }
 @media(max-width:767px){
@@ -239,8 +240,8 @@ details[open] .minus{display:inline}
   .hero-text{padding-bottom:40px}
   .facts{grid-template-columns:1fr;gap:14px;padding-top:22px;padding-bottom:32px}
   .fact-top{font-size:20px}
-  .glow{top:0;left:-30%;width:90%;height:74%}
-  .offer-top,.about,.faq,.book,.visit,.name-in,.shelf,.goods,.row,.words{grid-template-columns:1fr}
+  .glow{top:-6%;left:4%;width:90%;height:74%}
+  .offer-top,.about,.faq,.book,.visit,.happen,.name-in,.shelf,.goods,.row,.words{grid-template-columns:1fr}
   .offer-top{gap:24px;padding-bottom:48px}
   .panels{grid-template-columns:1fr;gap:0;padding-left:24px;padding-right:24px;padding-bottom:72px}
   .panel{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:center;height:auto;min-height:0;border-top:1px solid #6f5a45;padding-top:22px;padding-bottom:22px}
@@ -251,7 +252,7 @@ details[open] .minus{display:inline}
   #heather{padding-top:0}
   .duo{margin-left:-24px;margin-right:-24px;padding-left:0;padding-bottom:56px}
   .duo .framed{padding-top:0;padding-right:0;padding-bottom:0;padding-left:0}
-  .duo .framed img{height:420px;object-fit:cover;object-position:50% 70%}
+  .duo .framed img{height:460px;object-fit:cover;object-position:50% 0}
   .duo .gold-frame{display:none}
   .duo-small{left:24px;width:34%}
   .creds{grid-template-columns:1fr;gap:36px;padding-top:72px}
@@ -267,7 +268,7 @@ details[open] .minus{display:inline}
   .good{padding-bottom:28px}
   .name-in{gap:24px}
   .name-text{padding-bottom:48px}
-  .rows{margin-top:48px}
+  .happen{padding-top:44px;gap:40px}
   .list{padding-top:48px;padding-right:36px;padding-bottom:48px;padding-left:36px}
   .strip{font-size:19px;padding-top:15px;padding-bottom:15px}
   .words{padding-top:44px}
@@ -292,7 +293,7 @@ details[open] .minus{display:inline}
 <main id="top">
 
 <section class="hero">
-  <div class="hero-pic settle"><span class="glow"></span><picture><source media="(max-width:767px)" srcset="img/reiki-hands-phone.jpg"><img src="img/reiki-hands.jpg" alt="A practitioner’s hands resting beside a client’s face in candlelight" width="2200" height="1430"></picture></div>
+  <div class="hero-pic settle"><span class="glow"></span><picture><source media="(max-width:767px)" srcset="img/hero-altar-phone.jpg"><img src="img/hero-altar.jpg" alt="A lit candle, rose quartz and a feather on Heather’s star-patterned altar cloth" width="2200" height="1430"></picture></div>
   <div class="hero-side"></div><div class="hero-low"></div><div class="hero-top"></div>
   <div class="wrap hero-in">
     <div class="hero-text stack">
@@ -310,14 +311,14 @@ details[open] .minus{display:inline}
   <div class="wrap offer-top"><h2 class="h2 fade">What I offer</h2><p class="lead fade">Book a session, buy a blend or join an event.</p></div>
   <div class="panels">
     <a class="panel" href="#sessions"><img class="panel-pic" src="img/session-panel.jpg" alt="A client lying on a treatment table with a practitioner’s hands at their head" width="1000" height="1400" loading="lazy"><span class="panel-shade"></span><span class="gold-frame"></span><span class="panel-text"><span class="h3">Reiki sessions</span><span class="soft">One-on-one, in Halifax.</span><span class="link">How a session works</span></span></a>
-    <a class="panel" href="#blends"><img class="panel-pic" src="img/oil-panel.jpg" alt="A dropper above a small amber bottle of essential oil" width="1000" height="1400" loading="lazy"><span class="panel-shade"></span><span class="gold-frame"></span><span class="panel-text"><span class="h3">Essential oil blends</span><span class="soft">Rollers, oils and sprays, shipped across Canada.</span><span class="link">See the blends</span></span></a>
-    <a class="panel" href="#events"><img class="panel-pic" src="img/bowls-panel.jpg" alt="Brass singing bowls beside dried lavender" width="1000" height="1400" loading="lazy"><span class="panel-shade"></span><span class="gold-frame"></span><span class="panel-text"><span class="h3">Events and retreats</span><span class="soft">Reiki with sound, breathwork and cacao.</span><span class="link">See what’s on</span></span></a>
+    <a class="panel" href="#blends"><img class="panel-pic" src="img/blends-panel.jpg" alt="Three of Heather’s essential oil blends in dropper bottles behind a lit candle" width="1000" height="1400" loading="lazy"><span class="panel-shade"></span><span class="gold-frame"></span><span class="panel-text"><span class="h3">Essential oil blends</span><span class="soft">Rollers, oils and sprays, shipped across Canada.</span><span class="link">See the blends</span></span></a>
+    <a class="panel" href="#events"><img class="panel-pic" src="img/candles-panel.jpg" alt="Candles in amber glass on a wooden board at one of Heather’s events" width="1000" height="1400" loading="lazy"><span class="panel-shade"></span><span class="gold-frame"></span><span class="panel-text"><span class="h3">Events and retreats</span><span class="soft">Reiki with sound, breathwork and cacao.</span><span class="link">See what’s on</span></span></a>
   </div>
 </section>
 
 <section class="sec velvet" id="heather"><div class="wrap about">
   <div class="duo fade">
-    <div class="framed"><span class="gold-frame"></span><img src="img/heather-forest-light.jpg" alt="Evening sun through the trees beside a lake, photographed by Heather" width="1000" height="1250" loading="lazy"></div>
+    <div class="framed"><span class="gold-frame"></span><img src="img/heather-portrait.jpg" alt="Heather Cowell, wearing glasses, feather earrings and a dark sweater" width="1000" height="1250" loading="lazy"></div>
     <div class="duo-small"><img src="img/heather-roller-in-hand.jpg" alt="Heather’s hand holding one of her roller blends" width="700" height="875" loading="lazy"></div>
   </div>
   <div class="stack">
@@ -337,7 +338,7 @@ details[open] .minus{display:inline}
 </div></div></section>
 
 <section class="sec" id="sessions"><div class="wrap visit">
-  <div class="visit-pic fade"><img src="img/session-table.jpg" alt="A client resting with eyes closed while a practitioner cradles their head" width="1200" height="1600" loading="lazy"></div>
+  <div class="visit-pic fade"><img src="img/session-room.jpg" alt="Heather’s treatment table with a purple blanket, and her candlelit altar table behind it" width="1200" height="1600" loading="lazy"></div>
   <div class="stack">
     <h2 class="h2 fade">What happens in a session</h2>
     <div class="rule fade"></div>
@@ -354,7 +355,7 @@ details[open] .minus{display:inline}
 </div></section>
 
 <section class="velvet blends" id="blends">
-  <div class="oil"><img class="oil-pic" src="img/oil-wide.jpg" alt="Essential oil dripping from an amber bottle into an open palm" width="2200" height="1100" loading="lazy"><div class="oil-shade"></div>
+  <div class="oil"><img class="oil-pic" src="img/blends-wide.jpg" alt="I Am Worthy and Under Full Moon rollers beside a candle lantern, amethyst and feathers" width="2200" height="1100" loading="lazy"><div class="oil-shade"></div>
     <div class="wrap oil-text"><div class="stack"><h2 class="h2 fade">Essential oil blends</h2><p class="lead fade">I make each blend for a purpose and infuse it with Reiki.</p></div></div></div>
   <div class="wrap shelf">
     <div class="framed fade"><span class="gold-frame"></span><img src="img/heather-sacred-altar.jpg" alt="Sacred Altar, one of Heather’s blends, in a dark dropper bottle with a handwritten label" width="900" height="1200" loading="lazy"></div>
@@ -391,10 +392,12 @@ details[open] .minus{display:inline}
 
 <section class="sec" id="events"><div class="wrap">
   <div class="offer-top" style="padding-bottom:0"><h2 class="h2 fade">Events and retreats</h2><p class="lead fade">I bring Reiki to sound bowls, breathwork, cacao ceremonies and authentic dance, and I co-host retreats with other practitioners.</p></div>
+  <div class="happen">
+  <div class="framed fade"><span class="gold-frame"></span><img src="img/heather-event.jpg" alt="Heather in a purple cardigan, talking beside her table of blends at an event" width="1000" height="1000" loading="lazy"></div>
   <div class="rows">
     <div class="row fade"><h3 class="h3">Sacred Wild Hearts Gathering</h3><p class="soft">Details on Facebook</p><p class="row-link"><a class="link" href="https://facebook.com/events/s/-sacred-wild-hearts-gathering-/1514538900503877/">View event</a></p></div>
     <div class="row fade"><h3 class="h3">Reiki sessions in Enfield</h3><p class="soft">At Sacred Keys Wellness</p><p class="row-link soft">From January 2027</p></div>
-  </div>
+  </div></div>
 </div></section>
 
 <section class="sec velvet"><div class="wrap faq">
@@ -439,7 +442,7 @@ details[open] .minus{display:inline}
     <div class="stack" style="gap:0"><a href="#book">Contact</a><a href="tel:+19022216564">(902) 221 6564</a><a href="https://www.facebook.com/profile.php?id=61585193902141">Facebook</a></div>
     <div class="stack" style="gap:14px"><p>Halifax, Nova Scotia</p><p>Reiki, energy work and essential oils support relaxation and wellbeing. They do not replace medical care.</p></div>
   </div>
-  <div class="wrap"><p class="foot-base">Forest, roller and Sacred Altar photos by Heather Cowell. Other preview photos from Unsplash: <a href="https://unsplash.com/@tinymountain">tinymountain</a>, <a href="https://unsplash.com/@anyutakejbalo">anyutakejbalo</a>, <a href="https://unsplash.com/@kellysikkema">kellysikkema</a>, <a href="https://unsplash.com/@dremati">dremati</a>, <a href="https://unsplash.com/@blake_a">blake_a</a>, <a href="https://unsplash.com/@christinhumephoto">christinhumephoto</a>, <a href="https://unsplash.com/@arnold_nagy">arnold_nagy</a>.</p></div>
+  <div class="wrap"><p class="foot-base">Photos by Heather Cowell and Winter Tree Wellness. The Reiki session and snowy pines photos are preview stand-ins from Unsplash.</p></div>
 </footer>
 <script src="motion.js"></script>
 <script>
