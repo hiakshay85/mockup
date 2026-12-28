@@ -12,7 +12,7 @@
 @font-face{font-family:Gelasio;src:url(fonts/gelasio.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Open Sans";src:url(fonts/opensans.woff2) format("woff2");font-weight:300 800;font-display:swap}
 :root{
-  --teal:#1C685C;--deep:#02474C;--mid:#389C90;--mint:#80CCC8;--ink:#0B2527;--gold:#F2B01E;--gilt:#DBB45C;--cream:#F0EDE6;--sky:#E3E2E4;
+  --teal:#1C685C;--deep:#02474C;--mid:#389C90;--mint:#80CCC8;--ink:#0B2527;--gold:#F2B01E;--gilt:#DBB45C;--gilt-d:#C6973A;--cream:#F0EDE6;--sky:#E3E2E4;
   --soft:#3B5553;--line:#C8D4D0;--mist:#F1F6F5;--sea:#D5E5E1;--warm:#F6F3EC;--r:16px;
   --head:"Georgia Pro",Georgia,Gelasio,serif;--body:"Open Sans",Arial,sans-serif;
   --gut:clamp(20px,5vw,80px);--gap:clamp(60px,7.6vw,116px);
@@ -43,7 +43,7 @@ figcaption,.cap{font-size:14px;line-height:1.5;color:var(--soft)}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 18px;z-index:50}.skip:focus{left:8px;top:8px}
 
 /* header */
-header.top{position:sticky;top:0;z-index:30;background:var(--sky);transition:background .3s}
+header.top{position:sticky;top:0;z-index:30;background:var(--sky);box-shadow:0 1px 0 var(--gilt);transition:background .3s}
 header.top.on{background:#FAFCFB;box-shadow:0 1px 0 var(--gilt)}
 .bar{display:flex;align-items:center;gap:clamp(18px,2.6vw,40px);min-height:84px}
 .brand{display:flex;align-items:center;gap:18px;text-decoration:none;margin-right:auto}
@@ -269,7 +269,15 @@ form.msg .check{display:flex;gap:12px;align-items:center;font-weight:400;font-si
 form.msg .check input{width:22px;height:22px;accent-color:var(--teal);flex:none}
 .sent{grid-column:1/-1;color:var(--teal);font-weight:600}
 
-/* gilt: hairlines only */
+/* gilt: fine lines only */
+.under{border-top:2px solid var(--gilt)}
+.search{outline:1.5px solid var(--gilt);outline-offset:-1.5px}
+.intro .drift{outline:1.5px solid var(--gilt-d);outline-offset:clamp(8px,.9vw,14px)}
+.harbour{border-top:2px solid var(--gilt)}
+.link,.types a{text-decoration-color:var(--gilt-d)}.dark .link,.dark .types a{text-decoration-color:var(--gilt)}
+.shot{border-bottom:2px solid var(--gilt)}
+.serv li::before{background:var(--gilt-d);height:1.5px}
+@media (max-width:900px){.intro .drift{outline:0;border-bottom:2px solid var(--gilt)}}
 .panel:nth-of-type(odd)::after{content:"";position:absolute;inset:0;border:1.5px solid var(--gilt);border-radius:inherit;pointer-events:none}
 .card i{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--gilt)}
 
