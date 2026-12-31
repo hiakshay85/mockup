@@ -1,0 +1,339 @@
+{
+ "header_desktop_items": {
+  "top": {
+   "top_left": [],
+   "top_left_center": [],
+   "top_center": [],
+   "top_right_center": [],
+   "top_right": []
+  },
+  "main": {
+   "main_left": [
+    "logo"
+   ],
+   "main_left_center": [],
+   "main_center": [],
+   "main_right_center": [],
+   "main_right": [
+    "navigation",
+    "button"
+   ]
+  },
+  "bottom": {
+   "bottom_left": [],
+   "bottom_left_center": [],
+   "bottom_center": [],
+   "bottom_right_center": [],
+   "bottom_right": []
+  }
+ },
+ "header_mobile_items": {
+  "popup": {
+   "popup_content": [
+    "mobile-navigation"
+   ]
+  },
+  "top": {
+   "top_left": [],
+   "top_center": [],
+   "top_right": []
+  },
+  "main": {
+   "main_left": [
+    "mobile-logo"
+   ],
+   "main_center": [],
+   "main_right": [
+    "popup-toggle"
+   ]
+  },
+  "bottom": {
+   "bottom_left": [],
+   "bottom_center": [],
+   "bottom_right": []
+  }
+ },
+ "logo_layout": {
+  "include": {
+   "mobile": "",
+   "tablet": "",
+   "desktop": "logo"
+  },
+  "layout": {
+   "mobile": "",
+   "tablet": "",
+   "desktop": "standard"
+  }
+ },
+ "header_button_label": "Book a session",
+ "header_button_link": "/newsite/sessions/#book",
+ "mobile_trigger_label": "Menu",
+ "header_wrap_background": {
+  "desktop": {
+   "color": "rgba(0,0,0,0)"
+  }
+ },
+ "footer_top_columns": "1",
+ "footer_items": {
+  "top": {
+   "top_1": [
+    "footer-widget5"
+   ],
+   "top_2": [],
+   "top_3": [],
+   "top_4": [],
+   "top_5": []
+  },
+  "middle": {
+   "middle_1": [
+    "footer-widget1"
+   ],
+   "middle_2": [
+    "footer-widget2"
+   ],
+   "middle_3": [
+    "footer-widget3"
+   ],
+   "middle_4": [
+    "footer-widget4"
+   ],
+   "middle_5": []
+  },
+  "bottom": {
+   "bottom_1": [
+    "footer-html"
+   ],
+   "bottom_2": [],
+   "bottom_3": [],
+   "bottom_4": [],
+   "bottom_5": []
+  }
+ },
+ "footer_middle_columns": "4",
+ "footer_html_content": "{copyright} {year} Winter Tree Wellness",
+ "kadence_global_palette": {
+  "palette": [
+   {
+    "color": "#d3c2f0",
+    "slug": "palette1",
+    "name": "Palette1"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette2",
+    "name": "Palette2"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette3",
+    "name": "Palette3"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette4",
+    "name": "Palette4"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette5",
+    "name": "Palette5"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette6",
+    "name": "Palette6"
+   },
+   {
+    "color": "#221136",
+    "slug": "palette7",
+    "name": "Palette7"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette8",
+    "name": "Palette8"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette9",
+    "name": "Palette9"
+   }
+  ],
+  "active": "palette",
+  "second-palette": [
+   {
+    "color": "#d3c2f0",
+    "slug": "palette1",
+    "name": "Palette1"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette2",
+    "name": "Palette2"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette3",
+    "name": "Palette3"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette4",
+    "name": "Palette4"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette5",
+    "name": "Palette5"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette6",
+    "name": "Palette6"
+   },
+   {
+    "color": "#221136",
+    "slug": "palette7",
+    "name": "Palette7"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette8",
+    "name": "Palette8"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette9",
+    "name": "Palette9"
+   }
+  ],
+  "third-palette": [
+   {
+    "color": "#d3c2f0",
+    "slug": "palette1",
+    "name": "Palette1"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette2",
+    "name": "Palette2"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette3",
+    "name": "Palette3"
+   },
+   {
+    "color": "#f0e9f2",
+    "slug": "palette4",
+    "name": "Palette4"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette5",
+    "name": "Palette5"
+   },
+   {
+    "color": "#bfb2ca",
+    "slug": "palette6",
+    "name": "Palette6"
+   },
+   {
+    "color": "#221136",
+    "slug": "palette7",
+    "name": "Palette7"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette8",
+    "name": "Palette8"
+   },
+   {
+    "color": "#150e1d",
+    "slug": "palette9",
+    "name": "Palette9"
+   }
+  ]
+ },
+ "site_background": {
+  "desktop": {
+   "color": "#150e1d"
+  }
+ },
+ "content_background": {
+  "desktop": {
+   "color": "#150e1d"
+  }
+ },
+ "base_font": {
+  "size": {
+   "desktop": 17,
+   "mobile": 16
+  },
+  "lineHeight": {
+   "desktop": 1.7
+  },
+  "family": "Figtree",
+  "google": true,
+  "weight": "400",
+  "variant": "regular",
+  "color": "palette4"
+ },
+ "heading_font": {
+  "family": "Cormorant Garamond",
+  "google": true
+ },
+ "footer_widgets": [
+  "<a class=\"wt-foot-logo\" href=\"/\"><img src=\"http://localhost:8899/wp-content/uploads/2026/12/winter-tree-logo-light.png\" alt=\"Winter Tree Wellness\" width=\"640\" height=\"687\" loading=\"lazy\"></a>",
+  "<div class=\"wt-foot-links\"><a href=\"/newsite/sessions/\">Sessions</a><a href=\"/newsite/shop/\">Shop</a><a href=\"/newsite/events/\">Events</a><a href=\"/newsite/collaborations/\">Collaborations</a><a href=\"/newsite/about/\">About</a><a href=\"/newsite/blog/\">Blog</a></div>",
+  "<div class=\"wt-foot-links\"><a href=\"/newsite/contact/\">Contact</a><a href=\"tel:+19022216564\">(902) 221 6564</a><a href=\"mailto:heather@wintertreewellness.ca\">heather@wintertreewellness.ca</a><a href=\"https://www.facebook.com/profile.php?id=61585193902141\">Facebook</a><a href=\"/newsite/intake-form/\">Intake form</a><a href=\"/newsite/cancellation-policy/\">Cancellation policy</a></div>",
+  "<p>Halifax, Nova Scotia</p><p>Reiki, energy work and essential oils support relaxation and wellbeing. They do not replace medical care.</p>",
+  "<div class=\"wt-foot-signup\"><div><h2>New posts by email</h2><p>I’ll also let you know about openings, events and new blends.</p></div><div class=\"elementor wt-list\">[fluentform id=\"6\"]</div></div>"
+ ],
+ "post_archive_title_elements": [
+  "title",
+  "description"
+ ],
+ "post_archive_home_title": true,
+ "post_archive_elements": [
+  "feature",
+  "title",
+  "excerpt",
+  "readmore"
+ ],
+ "post_archive_columns": "2",
+ "post_archive_content_style": "unboxed",
+ "post_archive_element_readmore": {
+  "enabled": true,
+  "label": "Read the post"
+ },
+ "post_archive_element_feature": {
+  "enabled": true,
+  "ratio": "2-3",
+  "size": "large"
+ },
+ "post_title_elements": [
+  "title",
+  "excerpt"
+ ],
+ "post_title_element_excerpt": {
+  "enabled": true
+ },
+ "post_feature_position": "below",
+ "post_content_style": "unboxed",
+ "post_tags": false,
+ "post_related": false,
+ "post_layout": "narrow",
+ "post_comments": false,
+ "product_content_elements": [
+  "title",
+  "price",
+  "excerpt",
+  "add_to_cart"
+ ],
+ "product_above_layout": "none",
+ "product_content_style": "unboxed",
+ "product_related_columns": "3",
+ "product_archive_style": "action-visible",
+ "product_archive_button_style": "button"
+}
