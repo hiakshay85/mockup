@@ -289,6 +289,8 @@ details[open] .minus{display:inline}
 .top-text .lead{color:var(--snow)}
 .top-plain{padding-top:220px;padding-bottom:64px}
 .top-plain .stack{max-width:760px;gap:24px}
+.top-duo .framed{width:100%;max-width:440px;margin-left:auto}
+
 
 .split{display:grid;grid-template-columns:1fr 1fr;gap:112px;align-items:center}
 .split-wide{grid-template-columns:7fr 5fr}
